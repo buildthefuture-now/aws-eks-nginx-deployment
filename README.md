@@ -41,6 +41,7 @@ This project provisions an Amazon EKS cluster on AWS with Terraform and deploys 
    ```
 
 3. Connect kubectl to the new cluster and confirm the nodes are ready:
+<img width="810" height="75" alt="image" src="https://github.com/user-attachments/assets/9d91652c-e61d-488c-b337-7afedfd47149" />
    
    ```bash
    aws eks update-kubeconfig --region us-east-1 --name web-demo
