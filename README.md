@@ -64,6 +64,7 @@ kubectl port-forward svc/web-service 8080:80
 ```
 
 Keep this terminal open, then visit `http://localhost:8080`. You should see the nginx welcome page.
+<img width="1909" height="457" alt="image" src="https://github.com/user-attachments/assets/190b35cb-5463-4816-b010-3ab6d003432d" />
 
 ## Clean up
 
