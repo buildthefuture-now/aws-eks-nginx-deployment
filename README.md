@@ -1,5 +1,3 @@
-# aws-eks-nginx-deployment
-Deploys a 3-replica nginx app to AWS EKS with a ClusterIP Service
 # AWS EKS Nginx Deployment with Terraform
 
 This project provisions an Amazon EKS cluster on AWS with Terraform and deploys a 3-replica nginx web app to it with Kubernetes manifests.
